@@ -25,9 +25,8 @@ This repository documents my structured approach to learning
 JavaScript, from fundamental programming concepts to practical
 applications.
 
-As an **MCA postgraduate student**, my goal is to strengthen
-my programming skills through consistent coding practice,
-problem-solving exercises, and hands-on projects.
+My goal is to strengthen my programming skills through consistent 
+coding practice, problem-solving exercises, and hands-on projects.
 
 This repository serves as both:
 
