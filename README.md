@@ -55,45 +55,22 @@ My learning journey is divided into progressive stages.
 
 | Phase | Learning Topics | Status |
 |:---:|:---|:---:|
-| 01 | JavaScript Introduction & Basics | Not Started |
-| 02 | Variables, Data Types & Operators | Not Started |
-| 03 | Conditional Statements & Loops | Not Started |
-| 04 | Functions & Scope | Not Started |
-| 05 | Arrays, Objects & Strings | Not Started |
-| 06 | DOM Manipulation | Not Started |
-| 07 | Events & Form Handling | Not Started |
-| 08 | Modern JavaScript (ES6+) | Not Started |
-| 09 | Asynchronous JavaScript & APIs | Not Started |
-| 10 | Mini-Projects & Applications | Not Started |
+| 01 | JavaScript Introduction & Basics |
+| 02 | Variables, Data Types & Operators |
+| 03 | Conditional Statements & Loops |
+| 04 | Functions & Scope |
+| 05 | Arrays, Objects & Strings |
+| 06 | DOM Manipulation |
+| 07 | Events & Form Handling |
+| 08 | Modern JavaScript (ES6+) |
+| 09 | Asynchronous JavaScript & APIs | 
+| 10 | Mini-Projects & Applications | 
 
 **Progress Legend**
 
 - Not Started: Topic not yet explored.
 - In Progress: Currently learning and practicing.
 - Completed: Exercises and practical implementation finished.
-
----
-
-## Repository Highlights
-
-### JavaScript Fundamentals
-Topic-wise examples covering essential programming concepts.
-
-### Coding Exercises
-Practical exercises designed to strengthen problem-solving
-skills and reinforce JavaScript concepts.
-
-### Hands-On Projects
-Mini-projects demonstrating the practical implementation
-of JavaScript concepts.
-
-### Learning Notes
-Personal notes, important concepts, examples, and key
-takeaways from each learning stage.
-
-### Continuous Improvement
-Regular updates, code refactoring, and improvements
-as my understanding of JavaScript grows.
 
 ---
 
@@ -112,16 +89,6 @@ as my understanding of JavaScript grows.
 
 ## Project Showcase
 
-Projects will be added as I progress through my learning journey.
-
-| Project | Concepts Covered | Status |
-|:---|:---|:---:|
-| Calculator | Functions & Operators | Planned |
-| Number Guessing Game | Conditions & Loops | Planned |
-| Digital Clock | Date & DOM | Planned |
-| To-Do Application | DOM & Local Storage | Planned |
-| Quiz Application | Arrays & Events | Planned |
-| Weather Application | Fetch API & Async/Await | Planned |
 
 ---
 
