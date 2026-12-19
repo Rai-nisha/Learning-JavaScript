@@ -53,8 +53,8 @@ This repository serves as both:
 
 My learning journey is divided into progressive stages.
 
-| Phase | Learning Topics | Status |
-|:---:|:---|:---:|
+| Phase | Learning Topics |
+|:---:|:---|
 | 01 | JavaScript Introduction & Basics |
 | 02 | Variables, Data Types & Operators |
 | 03 | Conditional Statements & Loops |
